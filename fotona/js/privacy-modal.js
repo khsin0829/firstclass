@@ -33,7 +33,6 @@
         if (previousFocus) previousFocus.focus();
     };
     links.forEach(link => {
-        link.href = "#privacy-policy-modal";
         link.setAttribute("aria-haspopup", "dialog");
         link.addEventListener("click", event => {
             event.preventDefault();
