@@ -23,7 +23,7 @@
     align-items: start;
     gap: 24px;
     width: 100%;
-    padding: 42px;
+    padding: 56px 42px;
     border: 0;
     background: transparent;
     color: inherit;
@@ -81,7 +81,7 @@
     .treatment-card-toggle {
         grid-template-columns: minmax(0, 1fr) 20px;
         gap: 12px;
-        padding: 30px;
+        padding: 36px 30px;
     }
 
     .treatment-card-summary p {
