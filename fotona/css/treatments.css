@@ -361,8 +361,10 @@
 }
 .treatment-visual-figure img {
     display: block;
-    width: 100%;
+    width: 60%;
+    max-width: 600px;
     height: auto;
+    object-fit: contain;
     margin: 0 auto;
 }
 .treatment-visual-figure figcaption {
