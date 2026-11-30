@@ -421,6 +421,7 @@
     display: block;
     width: 100%;
     height: auto;
+    object-fit: contain;
 }
 .treatment-acne-visual figcaption {
     padding: 12px 16px 14px;
