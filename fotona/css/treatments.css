@@ -391,13 +391,19 @@
     max-width: none;
     margin: 8px 0 12px;
 }
+.tattoo-fractat-image-wrap {
+    width: 100%;
+    aspect-ratio: 2.85 / 1;
+    overflow: hidden;
+}
 .tattoo-fractat-figure img {
     display: block;
     width: 100%;
     max-width: none;
-    height: auto;
+    height: 100%;
     margin: 0;
-    object-fit: contain;
+    object-fit: cover;
+    object-position: center;
 }
 .tattoo-fractat-figure figcaption {
     margin-top: 8px;
