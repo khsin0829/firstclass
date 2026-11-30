@@ -352,3 +352,29 @@
         padding: 24px 18px;
     }
 }
+
+.treatment-visual-figure {
+    max-width: 760px;
+    margin: 28px auto 24px;
+    text-align: center;
+}
+.treatment-visual-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+.treatment-visual-figure figcaption {
+    margin-top: 12px;
+    color: #777770;
+    font-size: 13px;
+    line-height: 1.7;
+}
+@media (max-width: 700px) {
+    .treatment-visual-figure {
+        margin: 20px auto;
+    }
+    .treatment-visual-figure figcaption {
+        font-size: 12px;
+    }
+}
