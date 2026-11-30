@@ -411,8 +411,8 @@
 
 /* 여드름 카드: 활성 여드름 피부 단면 이미지 */
 .treatment-acne-visual {
-    max-width: 780px;
-    margin: 28px auto 24px;
+    width: 100%;
+    margin: 28px 0 24px;
     overflow: hidden;
     border-radius: 18px;
     background: #fff;
