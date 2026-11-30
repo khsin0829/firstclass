@@ -113,6 +113,14 @@
 .toning-safe-copy p, .toning-performance-grid p, .toning-device-list p, .toning-handpiece p { margin: 10px 0 0; }
 .toning-performance-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .toning-device-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+/* 관련 제품이 1개일 때 카드 중앙 정렬 */
+.toning-device-list:has(> article:only-child) {
+    grid-template-columns: minmax(0, 1fr);
+}
+.toning-device-list:has(> article:only-child) > article {
+    width: min(100%, 560px);
+    justify-self: center;
+}
 .toning-handpiece { margin-top: 14px; padding: 26px; background: #ecece9; }
 @media (max-width: 700px) {
  .toning-intro { grid-template-columns: 1fr; gap: 24px; padding-bottom: 40px; }
