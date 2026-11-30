@@ -382,14 +382,23 @@
     }
 }
 
+.toning-safe > .toning-section-heading {
+    margin-bottom: 8px;
+}
+
 .tattoo-fractat-figure {
     width: 100%;
     max-width: none;
-    margin: 28px 0 24px;
+    margin: 8px 0 12px;
 }
 .tattoo-fractat-figure img {
+    display: block;
     width: 100%;
     max-width: none;
     height: auto;
+    margin: 0;
     object-fit: contain;
+}
+.tattoo-fractat-figure figcaption {
+    margin-top: 8px;
 }
