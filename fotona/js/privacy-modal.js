@@ -44,6 +44,38 @@
     });
     modal.querySelectorAll("[data-privacy-close]").forEach(button => button.addEventListener("click", close));
     document.addEventListener("keydown", event => {
-        if (event.key === "Escape" && !modal.hidden) close();
+        if (modal.hidden) return;
+
+        if (event.key === "Escape") {
+            close();
+            return;
+        }
+
+        if (event.key !== "Tab") return;
+
+        const focusableElements = [...dialog.querySelectorAll(
+            'a[href], area[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), button:not([disabled]), iframe, object, embed, [contenteditable="true"], [tabindex]:not([tabindex="-1"])'
+        )].filter(element =>
+            !element.hidden &&
+            element.getAttribute("aria-hidden") !== "true" &&
+            element.getClientRects().length > 0
+        );
+
+        if (!focusableElements.length) {
+            event.preventDefault();
+            dialog.focus();
+            return;
+        }
+
+        const firstElement = focusableElements[0];
+        const lastElement = focusableElements[focusableElements.length - 1];
+
+        if (event.shiftKey && (document.activeElement === firstElement || !dialog.contains(document.activeElement))) {
+            event.preventDefault();
+            lastElement.focus();
+        } else if (!event.shiftKey && (document.activeElement === lastElement || !dialog.contains(document.activeElement))) {
+            event.preventDefault();
+            firstElement.focus();
+        }
     });
 })();
